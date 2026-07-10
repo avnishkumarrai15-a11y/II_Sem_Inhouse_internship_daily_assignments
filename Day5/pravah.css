@@ -1,0 +1,346 @@
+:root {
+  --maroon: #7B1E3A;
+  --maroon-dark: #4A1225;
+  --gold: #D9A441;
+  --gold-light: #F0C77E;
+  --sand: #FBF0DC;
+  --teal: #0F6E6E;
+  --ink: #2B1B17;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--sand);
+  color: var(--ink);
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Yatra One', cursive;
+}
+
+.section-tag {
+  display: inline-block;
+  background: rgba(123, 30, 58, 0.1);
+  color: var(--maroon);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- NAVBAR ---------- */
+.pravah-nav {
+  background-color: var(--maroon-dark);
+}
+.navbar-brand {
+  color: white;
+  font-size: 1.4rem;
+}
+.navbar-brand .accent {
+  color: var(--gold);
+}
+.nav-link {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: var(--gold) !important;
+}
+.btn-nav-cta {
+  background: var(--gold);
+  color: var(--maroon-dark) !important;
+  padding: 6px 20px !important;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
+  color: white;
+  padding: 100px 0 70px;
+  overflow: hidden;
+}
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(217, 164, 65, 0.18), transparent 35%),
+    radial-gradient(circle at 85% 15%, rgba(15, 110, 110, 0.25), transparent 35%),
+    radial-gradient(circle at 50% 90%, rgba(217, 164, 65, 0.12), transparent 40%);
+  pointer-events: none;
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+}
+.eyebrow {
+  color: var(--gold-light);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+.fest-title {
+  font-size: 3.6rem;
+  margin-bottom: 14px;
+}
+.fest-title span {
+  color: var(--gold);
+}
+.tagline {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.15rem;
+  margin-bottom: 36px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.time-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid var(--gold);
+  border-radius: 14px;
+  padding: 18px 22px;
+  min-width: 88px;
+}
+.time-box span {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.time-box label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.8);
+}
+.live-now {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.btn-cta {
+  background: var(--gold);
+  color: var(--maroon-dark);
+  border: none;
+  font-weight: 700;
+  border-radius: 30px;
+  padding: 12px 32px;
+}
+.btn-cta:hover {
+  background: var(--gold-light);
+  color: var(--maroon-dark);
+}
+.btn-outline-cta {
+  border: 2px solid var(--gold);
+  color: white;
+  border-radius: 30px;
+  font-weight: 700;
+  padding: 12px 32px;
+}
+.btn-outline-cta:hover {
+  background: var(--gold);
+  color: var(--maroon-dark);
+  border-color: var(--gold);
+}
+
+/* ---------- ABOUT ---------- */
+.about-section {
+  padding: 80px 0;
+}
+.about-section h2 {
+  color: var(--maroon);
+  margin-bottom: 18px;
+  font-size: 2.1rem;
+}
+.about-section p {
+  line-height: 1.75;
+  font-size: 1.02rem;
+  color: #4a3f3a;
+}
+.motif-box {
+  background: white;
+  border: 2px dashed var(--gold);
+  border-radius: 20px;
+  padding: 50px 20px;
+  text-align: center;
+  font-size: 3rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* ---------- HIGHLIGHTS ---------- */
+.highlights-section {
+  background: var(--maroon);
+  padding: 50px 0;
+}
+.highlight-box {
+  color: white;
+}
+.highlight-box i {
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 8px;
+  display: block;
+}
+.highlight-box h3 {
+  font-size: 2rem;
+  margin-bottom: 4px;
+}
+.highlight-box p {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+/* ---------- EVENTS ---------- */
+.events-section {
+  padding: 80px 0;
+}
+.events-section h2 {
+  color: var(--maroon);
+  font-size: 2.1rem;
+}
+
+.event-card {
+  background: white;
+  border: 2px solid var(--gold);
+  border-radius: 18px;
+  padding: 24px;
+  position: relative;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(123, 30, 58, 0.15);
+}
+.event-day {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: var(--maroon);
+  color: white;
+  padding: 5px 16px;
+  border-bottom-left-radius: 14px;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+.event-category {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.category-Cultural { background: #fce4ec; color: #9c2b57; }
+.category-Technical { background: #e0f2f1; color: #0f6e6e; }
+.category-Finale { background: #fff3cd; color: #8a6d1a; }
+
+.event-card h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.event-meta {
+  font-size: 0.85rem;
+  color: #8a7a6f;
+  margin-bottom: 10px;
+}
+.event-meta i {
+  color: var(--gold);
+  margin-right: 4px;
+}
+.event-desc {
+  display: none;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #5a4d46;
+  margin-top: 10px;
+}
+.toggle-btn {
+  background: none;
+  border: none;
+  color: var(--teal);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+/* ---------- REGISTER ---------- */
+.register-section {
+  background: var(--maroon-dark);
+  padding: 80px 0;
+}
+.register-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+}
+.register-card h2 {
+  color: var(--maroon);
+  font-size: 1.9rem;
+}
+.register-card p {
+  color: #8a7a6f;
+  margin-bottom: 20px;
+}
+.form-error {
+  color: #c0392b;
+  font-size: 0.85rem;
+  min-height: 18px;
+}
+.form-success {
+  color: var(--teal);
+  font-weight: 600;
+  text-align: center;
+  margin-top: 16px;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(217, 164, 65, 0.25);
+}
+
+/* ---------- FOOTER ---------- */
+.pravah-footer {
+  background: var(--ink);
+  color: white;
+  padding: 28px 0;
+}
+
+/* ---------- RESPONSIVE ----------
+   Bootstrap's grid handles most of this; these tweaks
+   just adjust hero sizing on small screens. */
+@media (max-width: 576px) {
+  .fest-title { font-size: 2.4rem; }
+  .time-box { min-width: 68px; padding: 12px 14px; }
+  .time-box span { font-size: 1.5rem; }
+  .motif-box { font-size: 2rem; padding: 30px 10px; }
+}
